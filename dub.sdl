@@ -1,0 +1,5 @@
+name "set-keyboard"
+description "Mini program to activate my settings for my ergodox / kinesis keyboards."
+authors "Christian Koestlin"
+copyright "Copyright © 2025, Christian Koestlin"
+license "MIT"
