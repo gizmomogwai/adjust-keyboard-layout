@@ -1,16 +1,2 @@
 .dub
-docs.json
-__dummy.html
-docs/
-/set-keyboard
-set-keyboard.so
-set-keyboard.dylib
-set-keyboard.dll
-set-keyboard.a
-set-keyboard.lib
-set-keyboard-test-*
-*.exe
-*.pdb
-*.o
-*.obj
-*.lst
+out
